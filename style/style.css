@@ -1,6 +1,7 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 
 }
 .inter-font{
@@ -13,7 +14,7 @@
     border: 5px solid rgb(255, 0, 0);
 
     padding: 16px 200px;
-    margin: 0 auto;
+    margin: 0 auto; 
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -34,19 +35,160 @@
     padding: 12px 16px;
     font-size: 16px;
     font-weight: 600;
-    border-radius: 30px;
-    background: #a03fe0;
-    background: linear-gradient(201deg,rgba(160, 63, 224, 1) 18%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 76%);
     color: white;
+    border-radius: 1000px;
+    border-radius: 10000px;
+    background: var(--Linear, linear-gradient(47.64deg, rgba(247, 233, 63, 1),rgba(251, 9, 180, 1),rgba(145, 0, 248, 1)));
     border: none;
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 4px;
     cursor: pointer;
 
 }
-#arrow-sign {
-    height: 20px;
-    width: 20px;
+
+
+main {
+    background: url(/assets/hero-bg.png);
+    min-height: 760px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
 }
 
+main>div.circle-section{
+    position: relative;
+    margin-bottom: 40px;
+}
+
+main>div .img-circle{
+
+    width: 350px;
+    height: auto;
+
+
+}
+
+main>div .img-microphone{
+    width: 150px;
+    height: auto;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+}
+main>div .badge{
+    background-color: #00FF88;
+    color: black;
+    font-size: 18px;
+    font-weight: 500px;
+    padding: 8px 16px;
+    border-radius: 1000px;
+    position: absolute;
+    left: 260px;
+    top: 20px;
+}
+
+main>h2{
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 8px;
+
+}
+main>p{
+    font-size: 16px;
+    margin-bottom: 24px;
+
+}
+main .btn{
+    border: 5px solid rgb(255, 0, 0);
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.btn-1{
+    background: var(--Linear, linear-gradient(47.64deg, rgba(247, 233, 63, 1),rgba(251, 9, 180, 1),rgba(145, 0, 248, 1)));
+    padding: 12px 20px;
+    border-radius: 1000px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    display: flex;
+    gap: 8px;
+   
+}
+.btn-2{
+    background: transparent;
+    padding: 12px 20px;
+    border: #00FF88 2px solid;
+    border-radius: 1000px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #00FF88;
+    display: flex;
+    gap: 8px;
+   
+}
+
+section{
+    background: #1A0B2E;
+    border: white 5px solid;
+    min-height: 647px;
+    text-align: center;
+    color: white;
+    padding: 50px 200px 120px 200px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+
+}
+
+.about-container h2{
+    font-size:  48px;
+    font-weight: 700px;
+    margin-bottom: 16px;
+
+
+}
+.about-container p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgba(255, 255, 255, 0.728);
+
+}
+.divider {
+    border: none;
+    height: 1px;
+    margin: 80px 0;
+    width: 100%;
+    background-color: #5353536d;
+    
+}
+
+.card-table{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 80px;
+    justify-content: center;
+  
+}
+.card-table div h2{
+    font-size: 48px;
+    font-weight: 800;
+    color: #00FF88;
+}
+.card-table div p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgba(255, 255, 255, 0.728);
+}
