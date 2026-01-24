@@ -250,7 +250,6 @@ section.about{
 }
 .why-container div:nth-child(2){
     grid-column: span 2;
-    /* grid-row: span 2; */
 }
 .why-container div:nth-child(3){
     grid-column: span 2;
@@ -267,12 +266,9 @@ section.about{
 section.feature-section{
     background: #1A0B2E;
     color: rgb(255, 255, 255);
-    width: 100%;
-    min-width: 1200px;
     padding: 120px 200px;
     display: flex;
     flex-direction: column;
-    border: #00FF88 2px solid;
 
 }
 section.feature-section>h2{
@@ -377,18 +373,7 @@ section.feature-section>h2{
 
 /* --------host section------------- */
 .host-section{
-    /* background: #230E3D; */
     color: white;
-    /* width: 100%; */
-    /* min-width: 1200px;
-    height: 100%;
-    max-height: 380px; */
-    /* display: flex; */
-    /* flex-direction: column; */
-    /* align-items: center; */
-    /* justify-content: center; */
-    border: #00FF88 2px solid;
-
 }
 .host-container h2{
     font-size: 48px;
@@ -397,9 +382,7 @@ section.feature-section>h2{
     margin-bottom: 40px;
 }
 .host-card{
-    border: #b8f30a 5px solid;
     background: #34175a;
-
     display: flex;
     align-items: center;
     justify-content: center;
@@ -435,4 +418,43 @@ section.feature-section>h2{
     margin-right: 8px;
     border: rgba(249, 249, 249, 0.329) 2px solid;
     padding: 10px;
+}
+footer{
+    background: url('/assets/footer-bg.png');
+    color: white;
+    padding: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.footer-container div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.footer-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    flex-direction: column;
+    color: rgba(255, 255, 255, 0.728);
+}
+.footer-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    font-size: 16px;
+    font-weight: 500;
+  
+}
+.footer-icon span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 8px;
+    color: white;
 }
